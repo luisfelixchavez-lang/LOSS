@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LOSS | Premium Urban Wear</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0b0e;
+      --primary:#ffffff;
+      --accent:#bfa56a;
+      --muted:#9ca3af;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family:'Montserrat',sans-serif;
+      background:var(--bg);
+      color:var(--primary);
+      line-height:1.6;
+    }
+    header{
+      position:fixed;top:0;left:0;width:100%;z-index:100;
+      display:flex;justify-content:space-between;align-items:center;
+      padding:20px 60px;
+      background:rgba(0,0,0,.45);backdrop-filter:blur(12px);
+    }
+    .logo{
+      display:flex;align-items:center;gap:15px
+    }
+    .logo img{
+      height:42px
+    }
+    nav a{
+      margin-left:30px;text-decoration:none;color:white;font-weight:500;
+      transition:.3s
+    }
+    nav a:hover{color:var(--accent)}
+
+    .hero{
+      height:100vh;
+      background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.85)),url('4 MODELOS.png') center/cover no-repeat;
+      display:flex;align-items:center;padding:0 80px
+    }
+    .hero-content{max-width:650px}
+    .hero h2{font-size:4rem;font-weight:800;margin-bottom:20px}
+    .hero p{color:var(--muted);font-size:1.1rem;margin-bottom:40px}
+    .btn{
+      padding:15px 40px;border:2px solid var(--accent);
+      color:white;text-decoration:none;font-weight:600;
+      letter-spacing:2px;transition:.3s
+    }
+    .btn:hover{background:var(--accent);color:black}
+
+    section{padding:120px 80px}
+    .section-title{
+      font-size:2.6rem;font-weight:800;margin-bottom:70px;text-align:center
+    }
+
+    .grid{
+      display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:50px
+    }
+    .card{
+      position:relative;overflow:hidden;border-radius:24px
+    }
+    .card img{width:100%;height:100%;object-fit:cover;transition:.6s}
+    .card:hover img{transform:scale(1.08)}
+    .card-info{
+      position:absolute;bottom:0;left:0;width:100%;padding:35px;
+      background:linear-gradient(to top,rgba(0,0,0,.9),transparent)
+    }
+    .card-info h3{font-size:1.5rem;font-weight:700}
+    .card-info p{color:var(--muted);font-size:.95rem}
+
+    .about{
+      display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center
+    }
+    .about img{width:100%;border-radius:32px}
+    .about h3{font-size:2.3rem;font-weight:800;margin-bottom:25px}
+    .about p{color:var(--muted);font-size:1.05rem}
+
+    .cta{
+      background:linear-gradient(135deg,#d6c28a,#8f7a42);
+      text-align:center;border-radius:44px;padding:110px 40px
+    }
+    .cta h2{font-size:3.1rem;font-weight:800;margin-bottom:20px;color:#0b0b0e}
+    .cta p{max-width:720px;margin:0 auto 40px;color:#1f2937}
+
+    footer{
+      padding:60px;text-align:center;color:var(--muted)
+    }
+
+    @media(max-width:900px){
+      header{padding:20px 30px}
+      .hero{padding:0 30px}
+      section{padding:100px 30px}
+      .hero h2{font-size:2.8rem}
+      .about{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <img src="logo.png" alt="LOSS logo">
+  </div>
+  <nav>
+    <a href="#coleccion">Colección</a>
+    <a href="#about">Marca</a>
+    <a href="#shop">Comprar</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h2>ESTILO PREMIUM.<br>PRESENCIA ABSOLUTA.</h2>
+    <p>Diseño sofisticado, urbano y contemporáneo. LOSS representa una nueva era de elegancia accesible.</p>
+    <a href="#coleccion" class="btn">DESCUBRIR LOSS</a>
+  </div>
+</section>
+
+<section id="coleccion">
+  <h2 class="section-title">COLECCIÓN ICONIC</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="MODELO MUJER.png" alt="Modelo mujer LOSS">
+      <div class="card-info">
+        <h3>Elegant Power</h3>
+        <p>Fuerza, minimalismo y lujo moderno</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="4 MODELOS.png" alt="Cuatro modelos LOSS">
+      <div class="card-info">
+        <h3>Urban Elite</h3>
+        <p>Versatilidad premium para cualquier escenario</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="about">
+    <div>
+      <h3>LOSS DEFINE EL NUEVO LUJO</h3>
+      <p>Inspirada en el diseño europeo contemporáneo, LOSS ofrece prendas de alta calidad con una estética elegante, poderosa y atemporal. Cada pieza comunica estatus, seguridad y estilo auténtico.</p>
+    </div>
+    <img src="MODELO MUJER.png" alt="Modelo elegante LOSS">
+  </div>
+</section>
+
+<section id="shop">
+  <div class="cta">
+    <h2>VISTE CON INTENCIÓN</h2>
+    <p>LOSS no es moda rápida. Es presencia, carácter y diseño pensado para destacar.</p>
+    <a href="#" class="btn">IR A LA TIENDA</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 LOSS — Premium Urban Wear</p>
+</footer>
+
+</body>
+</html>
